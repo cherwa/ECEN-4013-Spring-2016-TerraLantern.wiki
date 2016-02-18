@@ -5,9 +5,13 @@
 
 ###Team Members
 David Jennings
+
 Austin Colby
+
 Ryan McIver 
+
 Brandon Twilley
+
 Charles Miller
 
 ###Block Diagram
