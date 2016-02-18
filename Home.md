@@ -4,9 +4,9 @@
 [Source](http://www.americabyrail.com/Portals/0/lantern.jpg)
 
 ###Team Members
-David Jennings
+David Jennings (Project Manager)
 
-Austin Colby
+Austin Colby (Lead Engineer)
 
 Ryan McIver 
 
