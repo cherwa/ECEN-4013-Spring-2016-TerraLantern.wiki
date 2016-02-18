@@ -1,7 +1,7 @@
 ## Welcome to the Charon's Lantern Keepers wiki!
 
-![lantern](http://www.americabyrail.com/Portals/0/lantern.jpg)
-[Source](http://www.americabyrail.com/Portals/0/lantern.jpg)
+![lantern](https://liveforfilms.files.wordpress.com/2010/03/charon.jpg)
+[Source](https://liveforfilms.files.wordpress.com/2010/03/charon.jpg)
 
 ###Team Members
 David Jennings (Project Manager)
