@@ -1,7 +1,7 @@
 # [Home](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki)
 
 #Team Documentation
-#[Block Diagrams] (https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/master/BlockDiagram.PNG)
+#[Block Diagrams] (https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Block-Diagrams)
 
 #Team Members
 
