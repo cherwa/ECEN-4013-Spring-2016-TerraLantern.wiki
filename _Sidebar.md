@@ -6,10 +6,25 @@
 #Team Members
 
 ###David Jennings
+Research
+
+Prototyping
 ###Austin Colby
+Research
+
+Prototyping
 ###Ryan McIver
+Research
+
+Prototyping 
 ###Charlie Miller
+Research
+
+Prototyping
 ###Brandon Twilley
+Research
+
+Prototyping
 
 #Integration 1
 #Integration 2
