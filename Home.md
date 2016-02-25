@@ -4,16 +4,13 @@
 [Source](https://liveforfilms.files.wordpress.com/2010/03/charon.jpg)
 
 ##The Lantern's Origin
-The Source, the origin of all things. The Source created Elysium, the perfect world. But life did not take
-hold, this world was void of existence. Realizing that perfection is nothing, the Source split off its perfect
-world, into seven imperfect worlds. To balance the seven worlds the Source created the Fulcrum, an
-entity that bridges the seven worlds together, and the Arbiters, to guard the gateway into the Fulcrum.
-They are seven Arbiters, one for each world. Each Arbiter carries with them a Regalia, the lock to
-gateway of the Fulcrum. The Regalia also serves as a tool that the Arbiter can use to defend himself.
-Opening the gateway to the other worlds can also bring fourth the essence of that world.
-The Arbiter of Earth’s Regalia is the Terra Lantern. The Arbiter carries with him four sets of keys, each
-unlocking a different bridge to the other worlds. To unlock the gateway to the other worlds, the Arbiter
-inserts a key into the lantern. From the Lanterns light, a portal opens.
+
+According to Greek Mythology, there was a being named Charon. Charon was the ferryman to the Underworld, working for Hades. Charon's job was to ferry the newly deceased across the rivers Styx and Acheron, both which seperated the world of the living from the Underworld. Charon had a sole lantern with him at all times. This lantern was his light to guide him between the world of the living and the Underworld. This lantern is said to hold power beyond all comprehension. This Lantern acts as a portal to many different worlds. 
+
+Years ago, a group of archaeologist were digging at a site in Greece and came upon Charon's lantern. Knowing that a power such as this could not get out to the world, they formed a seceret group dedicated to keeping this lantern a secret. Known only through rumors, Charon's Lantern Keepers work from the shadows. Opening the lantern to the other worlds can also bring fourth the essence of that world.The seceret group of Earth has named the lantern the Terra Lantern. The members of the group carries with them four sets of keys, each unlocking a different bridge to the other worlds. To unlock the gateway to the other worlds, the user inserts a key into the lantern. From the Lanterns light, a portal opens. Using the Lantern to reach other worlds, they have learned how to harness the powers from each world and use them to protect earth from extreme threats. 
+
+The story of Charon's Lantern Keepers, just like acient greek stories, has become only but a myth. Until now. Back from the shadows, the seceret group, dedicated to protecting the lantern and learning it's secrets, has emerged to restore order to this new world.  
+
 ###Team Members
 David Jennings (Project Manager)
 
