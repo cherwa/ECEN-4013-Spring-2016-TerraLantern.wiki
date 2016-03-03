@@ -14,7 +14,7 @@ Gantt Chart
 
 Prototyping
 ###Austin Colby
-Research
+[Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Austin-Research)
 
 Prototyping
 ###Ryan McIver
