@@ -18,7 +18,7 @@ Research
 
 Prototyping
 ###Ryan McIver
-Research
+[Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Ryan-Research)
 
 Prototyping 
 ###Charlie Miller
