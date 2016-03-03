@@ -10,7 +10,7 @@ Gantt Chart
 #Team Members
 
 ###David Jennings
-[Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Research)
+[Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Power-Supply-Research)
 
 Prototyping
 ###Austin Colby
