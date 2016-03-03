@@ -102,4 +102,5 @@ My first choice for the P-Channel MOSFET is the BSH205G2.
 [Datasheet](http://www.nxp.com/documents/data_sheet/BSH205G2.pdf)
 
 
-
+#USE THIS COMPARATOR
+[Comparator Link](http://www.digikey.com/product-detail/en/microchip-technology/MCP6541RT-E%2FOT/MCP6541RT-E%2FOTCT-ND/1969571)
