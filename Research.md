@@ -5,6 +5,7 @@
 ###1st Choice
 
 ![6600mAh Battery](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/3f2c831a043f38d5bc639a718b48b8e4cafc86d2/353-03.jpg)
+
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/3f2c831a043f38d5bc639a718b48b8e4cafc86d2/353-03.jpg)
 
 Made with 3, load balanced, 2200 mAh lithium ion batteries. Each battery can provide 4400 mA which can provide a max current of 13 A. The lantern won’t need to draw more than 1.2A at a time. It has a PCM circuit on it which provides protection to the cells. This is much needed to ensure the safety of our project. It comes with a standard JST connector that will be able to work with either option for the charger circuit. 
@@ -14,11 +15,13 @@ Made with 3, load balanced, 2200 mAh lithium ion batteries. Each battery can pro
 [Battery Datasheet](https://www.adafruit.com/images/product-files/353/C450_-_ICR18650_6600mAh_3.7V_20140729.pdf)
 
 ![Dimensions](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/f9bcc01edb8127da2b35b2d91e13684a470d7a65/Research/Battery/Battery%20Dimensions.png)
+
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/f9bcc01edb8127da2b35b2d91e13684a470d7a65/Research/Battery/Battery%20Dimensions.png)
 
 ###2nd Option
 
 ![Battery 2](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/d2c647c87d0ae5fbc8ad957b5048144266fa8e59/Research/Battery/2nd%20option.jpg) 
+
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/d2c647c87d0ae5fbc8ad957b5048144266fa8e59/Research/Battery/2nd%20option.jpg)
 
 This 6Ah battery consists of 3 2000mAh LiPo batteries. This battery is my second choice but could just as easily be used as a first option.This battery has a slightly better charge rate. I am choosing to use my first option because it has a higher capacity
@@ -31,6 +34,7 @@ This 6Ah battery consists of 3 2000mAh LiPo batteries. This battery is my second
 
 ###1st Option
 ![1st Option](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/0cbef05d70000bf8106f1a996d77ff0465004010/Research/Charger/1st.jpg) 
+
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/0cbef05d70000bf8106f1a996d77ff0465004010/Research/Charger/1st.jpg)
 
 USB LiIon/LiPoly charger - v1.2
@@ -46,6 +50,7 @@ This board is great for DIY projects because it has 3 indicator LEDs - one for p
 ###2nd Option
 
 ![2nd Option](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/0cbef05d70000bf8106f1a996d77ff0465004010/Research/Charger/2nd.jpg) 
+
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/0cbef05d70000bf8106f1a996d77ff0465004010/Research/Charger/2nd.jpg)
 
 USB LiPoly Charger
@@ -67,6 +72,10 @@ For voltage regulators, our project will need two. One will regulate 3.3V and on
 [Regulator Datasheet](http://www.ti.com/lit/ds/symlink/tps63001.pdf)
 
 ##Low-Voltage Cut-off Circuit
+
+![Cutoff Circuit](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/77805108830150f03884c7a16e4a6ca42fc43614/Research/New%20folder%20(2)/circuit1.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/77805108830150f03884c7a16e4a6ca42fc43614/Research/New%20folder%20(2)/circuit1.png)
 
 The battery come preinstalled with a PCM circuit, which provides general circuit protection. The PCM board will shut the power off at 3 Volts. I would like to implement a 3.3V cut-off circuit into the project. The reason for doing this is to provide better protection for my battery, and the project overall. To do so, I have taken a past design from a group last semester and made it work for my system. Taking advice from Ben Browning, I created a cut off circuit for my project. The circuit will use a comparator chip to compare a reference 3.3 voltage from the regulator and comparing it to the discharging battery. The output of the comparator chip will then be sent to a MOSFET once the turn off signal is sent to the MOSFET, it will switch off power to the battery. This means that once the battery level is below the 3.3 reference voltage, it will turn off power to the circuit. The alterations I have made to suit my project involve the fact that I also have a 5 volt regulator in my project. Instead of just having 3.3 volts regulated, I am also having 5 volt. To make sure that the battery shuts both the 3.3 and 5 volt regulators off once it reaches 3.3 volts, I have added an extra p-channel mosfet into my design. This will switch off the power to the enable pin in the regulator, ensuring that both 3.3 and 5 volt regulators are turned off and power is completely shut off from the circuit. 
 
