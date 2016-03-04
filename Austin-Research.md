@@ -22,5 +22,31 @@ Cost: $8.22
 90 Degree LED (MTE9460WC) specs: 
 
  						
+![2](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/cab3795ff2b09f6e1c712cf1ac2272975ff38264/2.png)
 
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/cab3795ff2b09f6e1c712cf1ac2272975ff38264/2.png)
+
+![2](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/cab3795ff2b09f6e1c712cf1ac2272975ff38264/3.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/cab3795ff2b09f6e1c712cf1ac2272975ff38264/3.png)
+
+Transistors: 
+
+Plan A: 
+
+Cost: $1.80
+		
+BJT 2N2222A specs:  	
+
+![5](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2ad59966b6d484d120f02d71b96e1423c717290b/4.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2ad59966b6d484d120f02d71b96e1423c717290b/4.png)
+
+Plan B: 
+	
+BJT 2N3904 specs:  
+
+Cost: $0.18
+
+![56](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/7d1d6f5cb9a3815559788075be847adcbeac5172/7.png)
 
