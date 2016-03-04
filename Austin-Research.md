@@ -50,3 +50,10 @@ Cost: $0.18
 
 ![56](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/7d1d6f5cb9a3815559788075be847adcbeac5172/7.png)
 
+###IR Circuit 
+
+For alternate plans just replace appropriate components. 
+Voltage into first LED in current schematic is 2.81 V. 
+Voltage into second LED in current schematic is 1.4 V. 	
+
+![IR Circuit](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/6a12f5fc841a690b0154b8b5cc24af810e2e5ef6/df.png)
