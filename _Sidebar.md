@@ -5,7 +5,7 @@
 
 Flow Chart
 
-[Gantt Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Gantt-Chart)
+###[Gantt Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Gantt-Chart)
 
 #Team Members
 
