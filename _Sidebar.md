@@ -3,7 +3,7 @@
 #Team Documentation
 ###[Block Diagrams] (https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Block-Diagrams)
 
-Flow Chart
+###[Flow Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Flow-Chart)
 
 ###[Gantt Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Gantt-Chart)
 
