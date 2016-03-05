@@ -9,11 +9,11 @@
 
 #Team Members
 
-###David Jennings
+###David Jennings(Project Manager)
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Power-Supply-Research)
 
 Prototyping
-###Austin Colby
+###Austin Colby(Lead Engineer)
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Austin-Research)
 
 Prototyping
