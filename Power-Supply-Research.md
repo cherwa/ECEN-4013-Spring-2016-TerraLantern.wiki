@@ -67,6 +67,8 @@ There is also a ‘SYS OUT’ with a pre-installed JST connector which allows yo
 
 For voltage regulators, our project will need two. One will regulate 3.3V and one will regulate 5V. For both Buck and Boost operations I have chosen to use a TPS6300x chip. The ‘x’ varies between 1 and 2 depending on the 5 or 3.3 volts being regulated. This chip is adjustable while also have a fixed output voltage in each chip depending on the ‘x’. To configure the fixed output you just connect the feedback pin with the Output pin. Both the 3.3V and 5V regulator will output a fixed current of 1.6A which will be more than enough to power the individual parts of the Lantern. If larger volatages are needed for the project, the chips can be programmed to output variable volages. For our circuit though, the fixed voltages should be enough.
 
+
+
 [Regulator](http://www.digikey.com/product-detail/en/TPS63001DRCR/296-19643-1-ND/1016512)
 
 [Regulator Datasheet](http://www.ti.com/lit/ds/symlink/tps63001.pdf)
