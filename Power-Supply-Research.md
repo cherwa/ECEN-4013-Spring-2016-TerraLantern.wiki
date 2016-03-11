@@ -106,3 +106,8 @@ My first choice for the P-Channel MOSFET is the BSH205G2.
 
 #USE THIS COMPARATOR
 [Comparator Link](http://www.digikey.com/product-detail/en/microchip-technology/MCP6541RT-E%2FOT/MCP6541RT-E%2FOTCT-ND/1969571)
+
+#Potentiometer 
+
+[Source](http://www.digikey.com/product-detail/en/bourns-inc/3362P-1-503LF/3362P-503LF-ND/1003342)
+[Source 2](http://www.mouser.com/ProductDetail/Bourns/3386P-1-103LF/?qs=sGAEpiMZZMtjJbtednZihvVJ%252bHqmIeJb)
