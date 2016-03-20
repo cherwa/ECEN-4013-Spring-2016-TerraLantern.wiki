@@ -5,11 +5,14 @@
 
 ##The Lantern's Origin
 
-According to Greek Mythology, there was a being named Charon. Charon was the ferryman to the Underworld, working for Hades. Charon's job was to ferry the newly deceased across the rivers Styx and Acheron, both which seperated the world of the living from the Underworld. Charon had a sole lantern with him at all times. This lantern was his light to guide him between the world of the living and the Underworld. This lantern is said to hold power beyond all comprehension. 
+According to Greek Mythology, there was a being named Charon. Charon was the ferryman to the Underworld, working for Hades. Charon's job was to ferry the newly deceased across the rivers Styx and Acheron, both which separated the world of the living from the Underworld. Charon had a sole lantern with him at all times. This lantern was his light to guide him between the world of the living and the Underworld. This lantern is said to hold power beyond all comprehension. 
 
-Years ago, a group of archaeologist were digging at a site in Greece and came upon Charon's lantern. Knowing that a power such as this could not get out to the world, they formed a seceret group dedicated to keeping this lantern a secret. Known only through rumors, Charon's Lantern Keepers work from the shadows. Through studying the lantern they found that opening the lantern to the other worlds can also bring fourth the essence of that world. The seceret group of Earth has named the lantern the Terra Lantern. The members of the group carry with them four sets of keys, each unlocking a different bridge to the other worlds. To unlock the gateway to the other worlds, the user inserts a key into the lantern. From the Lanterns light, a portal opens. Using the Lantern to reach other worlds, they have learned how to harness the powers from each world and use them to protect earth from extreme threats. 
+Years ago, a group of archaeologist were digging at a site in Greece and came upon Charon's lantern. Knowing that a power such as this could not get out to the world, they formed a secret group dedicated to keeping this lantern a secret. Known only through rumors, Charon's Lantern Keepers work from the shadows. Through studying the lantern they found that opening the lantern to the other worlds can also bring fourth the essence of that world. The secret group of Earth has named the lantern the Terra Lantern. The members of the group carry with them four sets of keys, each unlocking a different bridge to the other worlds. To unlock the gateway to the other worlds, the user inserts a key into the lantern. From the Lanterns light, a portal opens. Using the Lantern to reach other worlds, they have learned how to harness the powers from each world and use them to protect earth from extreme threats. 
 
-The story of Charon's Lantern Keepers, just like acient greek stories, has become only but a myth. Until now. Back from the shadows, the seceret group, dedicated to protecting the lantern and learning it's secrets, has emerged to restore order to this new world.  
+The story of Charon's Lantern Keepers, just like Ancient Greek stories, has become only but a myth. Until now. Back from the shadows, the secret group, dedicated to protecting the lantern and learning it's secrets, has emerged to restore order to this new world.  
+
+##Project Guidelines
+[Terra Lantern](http://ecen4013.okstate.edu/docs/project2/sp2016/TerraLantern.pdf)
 
 ###Team Members
 David Jennings (Project Manager)
