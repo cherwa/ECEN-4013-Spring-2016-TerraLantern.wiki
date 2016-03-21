@@ -145,7 +145,5 @@ This LED is comparable to my preferred choice. However, according to its datashe
 The RGB LEDs mounted within our lantern will alert other players which attack we are currently using. The common RGB LEDs I chose are frosted to allow the colors to be mixed more clearly. For the LED controller, I chose to use the TLC5947 LED Driver. This driver allows 24 channels to be controlled individually with 12-bit PWM. This means that it can control up to 8 RGB LEDs individually. However, if necessary, more LEDs can be added in series later on, as the channels are constant current sinks.
 The visual driver that controls this board will be able to both set the colors of each LED and control whether they are on or off individually. This allows for the creation of basic animation for attacks.
 
-***NOTE: Research Datasheet primary option is different than what I actually chose. For this section, I chose one of my alternative approaches***
-
 ******Change TLC59711 to:*****
 Although the TLC59711 LED Driver is very similar to my primary choice, the TLC5947, the 59711's extra PWM resolution is not necessary for our project. It is preferred for our lantern to be able to control a greater number of LEDs with a lower resolution than to control a smaller number of LEDs at a greater resolution.
