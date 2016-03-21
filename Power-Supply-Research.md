@@ -75,9 +75,9 @@ For voltage regulators, our project will need two. One will regulate 3.3V and on
 
 ##Low-Voltage Cut-off Circuit
 
-![Cutoff Circuit](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/77805108830150f03884c7a16e4a6ca42fc43614/Research/New%20folder%20(2)/circuit1.png)
+![Cutoff Circuit](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/763a04c3e28ac1187a9b14b95bffe4e681fe6b35/lv.PNG)
 
-[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/77805108830150f03884c7a16e4a6ca42fc43614/Research/New%20folder%20(2)/circuit1.png)
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/763a04c3e28ac1187a9b14b95bffe4e681fe6b35/lv.PNG)
 
 The battery come preinstalled with a PCM circuit, which provides general circuit protection. The PCM board will shut the power off at 3 Volts. I would like to implement a 3.3V cut-off circuit into the project. The reason for doing this is to provide better protection for my battery, and the project overall. To do so, I have taken a past design from a group last semester and made it work for my system. Taking advice from Ben Browning, I created a cut off circuit for my project. The circuit will use a comparator chip to compare a reference 3.3 voltage from the regulator and comparing it to the discharging battery. The output of the comparator chip will then be sent to a MOSFET once the turn off signal is sent to the MOSFET, it will switch off power to the battery. This means that once the battery level is below the 3.3 reference voltage, it will turn off power to the circuit. The alterations I have made to suit my project involve the fact that I also have a 5 volt regulator in my project. Instead of just having 3.3 volts regulated, I am also having 5 volt. To make sure that the battery shuts both the 3.3 and 5 volt regulators off once it reaches 3.3 volts, I have added an extra p-channel mosfet into my design. This will switch off the power to the enable pin in the regulator, ensuring that both 3.3 and 5 volt regulators are turned off and power is completely shut off from the circuit. 
 
