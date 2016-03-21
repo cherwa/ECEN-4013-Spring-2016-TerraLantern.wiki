@@ -101,8 +101,6 @@ The CD4094 is a viable alternative to the SN74HC595, however the Texas Instrumen
 The LCD that I chose for the lantern is the HD44780 character display. This display is capable of displaying the amount text we need. It is small enough that it won't take up a large amount of space within the lantern, yet large enough to be clearly readable. While this display is powered by 5V, it is capable of reading the 3.3V logic signals from the PIC.
 By pairing this display with the SN74HC595 shift registers, it is possible to save I/O pins on our PIC to use for other aspects of the project. Our PIC will use 2 digital pins to write to the shift register and 1 digital pin for the "enable" input of the LCD display. The visual logic for the LCD will set the correct parallel outputs on the shift register before toggling the enable pin to send the appropriate text or command. The visual logic will allow the PIC to clear the display, set the cursor location, and write characters.
 
-***NOTE: Research Datasheet primary option is different than what I actually chose. For this section, I chose one of my alternative approaches***
-
 ##RGB LED Array
 
 ###Primary Choice
@@ -147,6 +145,7 @@ This LED is comparable to my preferred choice. However, according to its datashe
 The RGB LEDs mounted within our lantern will alert other players which attack we are currently using. The common RGB LEDs I chose are frosted to allow the colors to be mixed more clearly. For the LED controller, I chose to use the TLC5947 LED Driver. This driver allows 24 channels to be controlled individually with 12-bit PWM. This means that it can control up to 8 RGB LEDs individually. However, if necessary, more LEDs can be added in series later on, as the channels are constant current sinks.
 The visual driver that controls this board will be able to both set the colors of each LED and control whether they are on or off individually. This allows for the creation of basic animation for attacks.
 
+***NOTE: Research Datasheet primary option is different than what I actually chose. For this section, I chose one of my alternative approaches***
 
 ******Change TLC59711 to:*****
 Although the TLC59711 LED Driver is very similar to my primary choice, the TLC5947, the 59711's extra PWM resolution is not necessary for our project. It is preferred for our lantern to be able to control a greater number of LEDs with a lower resolution than to control a smaller number of LEDs at a greater resolution.
