@@ -34,9 +34,12 @@ To power our project, we have a 6600mAh battery that will connect to two voltage
 
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/50.png)
 
-![ulti](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/57.png)![3d](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/kk.png)
+![ulti](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/57.png)
 
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/57.png)
+
+![3d](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/kk.png)
+
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/kk.png)
 
 ![milled](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/jg.jpg)
