@@ -72,6 +72,10 @@ There is a 300k ohm resistor connected in a feedback loop. This become an hyster
 
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/ppppp.png)
 
+![tables](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/gggggggg.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/gggggggg.png)
+
 ![testing](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/m.jpg)
 
 
