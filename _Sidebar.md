@@ -7,6 +7,8 @@
 
 ###[Gantt Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Gantt-Chart)
 
+###[Team Finance Tracker](https://docs.google.com/spreadsheets/d/12nagKTcV_bk3LEi_jmCa5heYU1iAsR0VHfe4ipHKEr4/edit#gid=0)
+
 #Team Members
 
 ###David Jennings(Project Manager)
