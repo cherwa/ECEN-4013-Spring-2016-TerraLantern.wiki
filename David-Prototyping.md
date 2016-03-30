@@ -1,15 +1,45 @@
 #David Prototyping
 ##Power
 
+![BD](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/jk.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/jk.png)
+
 To power our project, we have a 6600mAh battery that will connect to two voltage regulators. One regulator will output 5V and the other will output 3.3V. The regulators will then feed into a MOSFET that will come off a low voltage cut-off circuit that will compare a reference voltage and the battery voltage. When the battery voltage goes below the reference voltage, it will turn off power to the circuit. I will detail every stage of my circuit below. 
 
 ###Battery
 
+The battery chosen for this project was a 6600mAh, 3.7V battery. When fully charged this battery is 4.2V. To prototype this battery I used a LIPO Balance Charger. With this device I was able to set a constant current draw from the battery. I chose 1A current draw and left the battery hooked to the device for two hours to simulate our two hour time restriction. Our battery was not fully charged, so it started at 3.7V, quickly dropped and became steady at 3.3V. It never went under 3.2V in the two hours. This means that our battery should be way more than enough to power out project due to the fact that we will not be pulling 1A for two hours constantly. 
 
+![Battery](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Battery.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Battery.png)
+
+![Table](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Battery1.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Battery1.png)
+
+![charg](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Battery2.jpg)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Battery2.jpg)
 
 ###Charger
 
+To charge this project a simple, USB battery charger was purchased. By soldering a 1k ohm resistor onto the board, the circuit is programmed to charge the battery at 1000mA. There are lights surface mounted onto the board that indicates charging, power, and when it is done charging. There is an USB input, a Battery JST connector, and a Load JST connector. The load connector will be used to connect the project to. 
+
+![charging](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Charging1.jpg)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Charging1.jpg)
+
+![d](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Charging.jpg)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/Charging.jpg)
+
 ###Voltage Regulator
+
+For our circuit, we will require two voltage regulators. One will supply 5V and the other will supply 3.3V. The regulators have a large range for input voltages, but our inputs will always be between 4.2V and 3.0V. At all voltages within the input range, it will will always output 5V and 3.3V respectively. 
+
+For prototyping I hooked each regulator up to a load that drew 1A from the regulators. With a 1A current draw I was able to read .5A at 3.3V and .6A at 5V. 1A is way overkill, but knowing the regulators can handle that much current boads well for this project. 
 
 ![reg](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/80fa66b1ff1b91f77b9c5f5a61ecff859aca5d69/l.png)
 
@@ -25,8 +55,31 @@ To power our project, we have a 6600mAh battery that will connect to two voltage
 
 ####3.3V
 
+![3.3](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/3.3Volts.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/3.3Volts.png)
+
+![3.3f](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/3.3Volts1.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/3.3Volts1.png)
+
+![3.3d](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/3.3Volts2.jpg)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/3.3Volts2.jpg)
 
 ####5V
+
+![5](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/fivevolt.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/fivevolt.png)
+
+![tab](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/fivevolt1.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/fivevolt1.png)
+
+![d](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/fivevolt2.png.jpg)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/2833a346bb7b9d3c56e66dedd1bf71afed1a7e2a/fivevolt2.png.jpg)
 
 ###Low Voltage Cut-off
 
