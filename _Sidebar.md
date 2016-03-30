@@ -26,7 +26,8 @@ Prototyping
 ###Charlie Miller
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Charlie-Research)
 
-Prototyping
+[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Charlie-Protoyping)
+
 ###Brandon Twilley
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Brandon-Research)
 
