@@ -9,7 +9,7 @@
 
 ###[Team Finance Tracker](https://docs.google.com/spreadsheets/d/12nagKTcV_bk3LEi_jmCa5heYU1iAsR0VHfe4ipHKEr4/edit?usp=sharing)
 
-#Team Members
+#[Team Members](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Team-Members)
 
 ###David Jennings(Project Manager)
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Power-Supply-Research)
