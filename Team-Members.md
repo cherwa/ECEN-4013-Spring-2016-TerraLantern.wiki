@@ -31,7 +31,7 @@ Charlie's spare time consists of running with his dog, Keen, skipping rocks, Lea
 
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/ef47bb1b9573302ccd85513f2cceaac7c53f8352/Team%20Members/12919702_1342945002398069_3585549399305669526_n.jpg)
 
-Ryan McIver is dope AF.
+Ryan McIver is a junior at Oklahoma State University pursuing a Bachelors of Science in Computer Engineering. His duties on the team consist of creating the key inputs and visual displays for the lantern. In his spare time, Ryan enjoys building guitar pedals, playing golf, and hammocking outside.
 
 ##Brandon Twilley
 
