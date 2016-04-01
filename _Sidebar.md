@@ -16,6 +16,7 @@
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Power-Supply-Research)
 
 [Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/David-Prototyping)
+
 ###Austin Colby(Lead Engineer)
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Austin-Research)
 
@@ -23,7 +24,8 @@ Prototyping
 ###Ryan McIver
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Ryan-Research)
 
-Prototyping 
+[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Austin-Protoyping)
+ 
 ###Charlie Miller
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Charlie-Research)
 
