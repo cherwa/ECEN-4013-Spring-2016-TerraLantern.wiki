@@ -22,6 +22,9 @@ Austin Colby is senior electrical engineering major specializing in communicatio
 
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/ef47bb1b9573302ccd85513f2cceaac7c53f8352/Team%20Members/11026290_10153749884810439_930617396772250774_n.jpg)
 
+Charlie is a double major in Electrical Engineering and Applied physics. Charlie is interested in developing his technical skills to one day contribute to solid state electronics and preserving Moore's law. His role on the team is lead programmer and his duties are Bluetooth communications, and main microprocessor programming, as well as packaging. 
+Charlie's spare time consists of running with his dog, Keen, skipping rocks, League of Legends, and saving money to go snowboarding.  
+
 ##Ryan McIver
 
 <img src="https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/ef47bb1b9573302ccd85513f2cceaac7c53f8352/Team%20Members/12919702_1342945002398069_3585549399305669526_n.jpg" width="400" height="400" />
