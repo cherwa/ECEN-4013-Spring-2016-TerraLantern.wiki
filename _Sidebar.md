@@ -1,6 +1,8 @@
 # [Home](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki)
 
 #Team Documentation
+###[About Team](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Team-Members)
+
 ###[Block Diagrams] (https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Block-Diagrams)
 
 ###[Flow Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Flow-Chart)
@@ -9,8 +11,7 @@
 
 ###[Team Finance Tracker](https://docs.google.com/spreadsheets/d/12nagKTcV_bk3LEi_jmCa5heYU1iAsR0VHfe4ipHKEr4/edit?usp=sharing)
 
-#[Team Members](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Team-Members)
-
+#Team Members
 ###David Jennings(Project Manager)
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Power-Supply-Research)
 
