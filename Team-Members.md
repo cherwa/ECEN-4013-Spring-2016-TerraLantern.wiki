@@ -34,3 +34,4 @@ Austin Colby is senior electrical engineering major specializing in communicatio
 
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/ef47bb1b9573302ccd85513f2cceaac7c53f8352/Team%20Members/10305430_584833064951308_4314583913278755335_n.jpg)
 
+Brandon is a senior in Electrical Engineering with a focus in Computer Engineering.  Much of Brandon's role consists of constructing the audio system and providing consultation for packaging.  In his spare time, he likes to work on programming projects, play fighting games, watching the Netflix series' Jessica Jones and Blacklist.  His favorite food is mom's homemade spaghetti.  
