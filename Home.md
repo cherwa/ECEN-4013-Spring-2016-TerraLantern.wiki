@@ -14,7 +14,7 @@ The story of Charon's Lantern Keepers, just like Ancient Greek stories, has beco
 ##Project Guidelines
 [Terra Lantern](http://ecen4013.okstate.edu/docs/project2/sp2016/TerraLantern.pdf)
 
-###[Team Members](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Team-Members)
+###Team Members
 David Jennings (Project Manager)
 
 Austin Colby (Lead Engineer)
