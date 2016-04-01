@@ -11,7 +11,7 @@
 
 ###[Team Finance Tracker](https://docs.google.com/spreadsheets/d/12nagKTcV_bk3LEi_jmCa5heYU1iAsR0VHfe4ipHKEr4/edit?usp=sharing)
 
-###(Project Guidelines)
+###[Project Guidelines](http://ecen4013.okstate.edu/docs/project2/sp2016/TerraLantern.pdf)
 
 #Team Members
 ###David Jennings(Project Manager)
