@@ -63,3 +63,35 @@
 ####Debug Locations
 
 ![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/099f52d5cd94149779a7938b7d023b240127712a/Ryan12.PNG)
+
+###Lock
+
+####Block Diagram
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan13.png)
+
+####Circuit
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan14.png)
+
+####Inputs to Block
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan15.PNG)
+
+####Outputs from Block
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan16.PNG)
+
+####Signals at Test Points
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan17.PNG)
+
+####Images
+
+<img src="https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan18.jpg" width="600" height="400" />
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan18.jpg)
+
+<img src="https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan19.jpg" width="600" height="400" />
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/e3f7a4eaabb8cb019229aa1069b025bf1f7a23ea/Ryan19.jpg)
