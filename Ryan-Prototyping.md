@@ -30,10 +30,13 @@
 
 ####Images
 
-<img src="https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/7aeaf0e5319fa1e83ec2e0e860db7d817297a746/Ryan6.jpg" width="500" height="400" />
+<img src="https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/7aeaf0e5319fa1e83ec2e0e860db7d817297a746/Ryan6.jpg" width="600" height="400" />
 
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/7aeaf0e5319fa1e83ec2e0e860db7d817297a746/Ryan6.jpg)
 
-<img src="https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/7aeaf0e5319fa1e83ec2e0e860db7d817297a746/Ryan7.jpg" width="500" height="400" />
+<img src="https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/7aeaf0e5319fa1e83ec2e0e860db7d817297a746/Ryan7.jpg" width="600" height="400" />
 
 [Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/7aeaf0e5319fa1e83ec2e0e860db7d817297a746/Ryan7.jpg)
+
+###Key Logic
+
