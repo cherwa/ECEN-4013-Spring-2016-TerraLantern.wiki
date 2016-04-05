@@ -37,7 +37,7 @@ Prototyping
 ###Brandon Twilley
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Brandon-Research)
 
-Prototyping
+[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Brandon-Prototying)
 
 #Integration 1
 #Integration 2
