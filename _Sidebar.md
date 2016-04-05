@@ -27,7 +27,7 @@
 ###Ryan McIver
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Ryan-Research)
 
-[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Ryan-Prototyping
+[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Ryan-Prototyping)
 
 ###Charlie Miller
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Charlie-Research)
