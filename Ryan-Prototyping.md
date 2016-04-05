@@ -40,3 +40,26 @@
 
 ###Key Logic
 
+####Block Diagram
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/099f52d5cd94149779a7938b7d023b240127712a/Ryan8.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/099f52d5cd94149779a7938b7d023b240127712a/Ryan8.png)
+
+####Flow Chart
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/099f52d5cd94149779a7938b7d023b240127712a/Ryan9.png)
+
+[Source](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/099f52d5cd94149779a7938b7d023b240127712a/Ryan9.png)
+
+####Inputs to Block
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/099f52d5cd94149779a7938b7d023b240127712a/Ryan10.PNG)
+
+####Outputs from Block
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/099f52d5cd94149779a7938b7d023b240127712a/Ryan11.PNG)
+
+####Debug Locations
+
+![](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/099f52d5cd94149779a7938b7d023b240127712a/Ryan12.PNG)
