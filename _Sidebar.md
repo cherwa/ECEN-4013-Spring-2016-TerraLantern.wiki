@@ -42,4 +42,4 @@
 #Integration 1
 #Integration 2
 
-#####[How to Use Git](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/How-to-use-Git)
+#[How to Use Git](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/How-to-use-Git)
