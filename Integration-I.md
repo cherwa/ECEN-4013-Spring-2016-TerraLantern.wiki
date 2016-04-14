@@ -43,7 +43,7 @@ Here the Lantern is in IDLE mode, which means that it is ready for a Key.
 
 ![flame2](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/1cc3085a245683492129fc51553d77641c4c5c06/IMG_20160409_185704.jpg)
 
-Here, the Flame key has been used. There are four indicators on the LCD screen. The first tells you which world you have entered, based on which key you have used. You can see a 22 on the LCD screen, that means the Key has been in lock for 22 seconds. Once the key has been removed, the Latern will go into COOLDOWN mode where it will begin counting down for as long as the key was in the lock. Once the counter has reached 0, another key can be used. There is a health indicator where it says "HP:[114]". The Status indicator shows the status of the game you are playing. 
+Here, the Flame key has been used. There are four indicators on the LCD screen. The first tells you which world you have entered, based on which key you have used. You can see a 22 on the LCD screen, that means the Key has been in lock for 22 seconds. Once the key has been removed, the Latern will go into COOLDOWN mode where it will begin counting down for as long as the key was in the lock. Once the counter has reached 0, another key can be used. There is a health indicator where it says "HP:[114]". The Status indicator shows the status of the game you are playing. The RGB LED Array, changes color based on which key is used. In the final stage of the project, the LEDs will have a different animation for each world.
 
 
 The next stage of the project is Integration II. We have already designed new boards, and in this next stage we will package everything into a physical Lantern. 
