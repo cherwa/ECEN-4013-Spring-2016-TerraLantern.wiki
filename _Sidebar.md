@@ -13,6 +13,8 @@
 
 ###[Team Finance Tracker](https://docs.google.com/spreadsheets/d/12nagKTcV_bk3LEi_jmCa5heYU1iAsR0VHfe4ipHKEr4/edit?usp=sharing)
 
+###[Video](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Team-Video)
+
 #Individual Systems
 
 ###David Jennings(Project Manager)
