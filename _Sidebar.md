@@ -45,5 +45,6 @@
 #Integration 1
 [Click Here for Integration Magic](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Integration-I)
 #Integration 2
+[Click Here for even better Integration Magic](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Integration-II)
 
 #[How to Use Git](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/How-to-use-Git)
