@@ -12,6 +12,9 @@ Years ago, a group of archaeologist were digging at a site in Greece and came up
 The story of Charon's Lantern Keepers, just like Ancient Greek stories, has become only but a myth. Until now. Back from the shadows, the secret group, dedicated to protecting the lantern and learning it's secrets, has emerged to restore order to this new world.  
 
 ###Team Members
+
+![team picture](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/5a3a9fbd28c224022f02267867b42e2823a69b9c/Team%20Members/13119820_1250621958283080_4245372156094121091_o.jpg)
+
 David Jennings (Project Manager)
 
 Austin Colby (Lead Engineer)
