@@ -15,15 +15,15 @@ The story of Charon's Lantern Keepers, just like Ancient Greek stories, has beco
 
 ![team picture](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/5a3a9fbd28c224022f02267867b42e2823a69b9c/Team%20Members/13119820_1250621958283080_4245372156094121091_o.jpg)
 
-David Jennings (Project Manager)
+David Jennings (Project Manager) (Far Right)
 
-Austin Colby (Lead Engineer)
+Austin Colby (Lead Engineer) (Second from the Left)
 
-Ryan McIver 
+Ryan McIver (Middle)
 
-Brandon Twilley
+Brandon Twilley (Second from the Right)
 
-Charles Miller
+Charles Miller (Far Left)
 
 ###Current Block Diagram
 ![Block Diagram v2](https://raw.githubusercontent.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/c0cd01f64fc00a5a54131d9bd447724020ca8e37/Block%20Diagrams/Block%20Diagram%20final%203.1.png)
