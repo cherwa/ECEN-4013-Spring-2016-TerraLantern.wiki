@@ -111,3 +111,5 @@ My first choice for the P-Channel MOSFET is the BSH205G2.
 
 [Source](http://www.digikey.com/product-detail/en/bourns-inc/3362P-1-503LF/3362P-503LF-ND/1003342)
 [Source 2](http://www.mouser.com/ProductDetail/Bourns/3386P-1-103LF/?qs=sGAEpiMZZMtjJbtednZihvVJ%252bHqmIeJb)
+
+#[How to Use Git](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/How-to-use-Git)
