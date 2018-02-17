@@ -1,7 +1,7 @@
 # [Home](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki)
 
 #Team Documentation
-###[Project Guidelines](http://ecen4013.okstate.edu/docs/project2/sp2016/TerraLantern.pdf)
+##[Project Guidelines](http://ecen4013.okstate.edu/docs/project2/sp2016/TerraLantern.pdf)
 
 ###[About the Team](https://github.com/cherwa/ECEN-4013-Spring-2016-TerraLantern/wiki/Team-Members)
 
